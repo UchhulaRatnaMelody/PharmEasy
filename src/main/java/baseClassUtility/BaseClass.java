@@ -26,6 +26,11 @@ public class BaseClass {
 	PropertyFileUtility prop = new PropertyFileUtility();
 	protected WebDriverUtility wdu = new WebDriverUtility();
 	
+	
+	@BeforeMethod
+	public void beforeMethod() {
+		
+	}
 
 	  @AfterMethod
 	  public void afterMethod() {

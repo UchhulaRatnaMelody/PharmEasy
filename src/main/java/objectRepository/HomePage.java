@@ -19,9 +19,7 @@ public class HomePage {
 		PageFactory.initElements(driver, this);
 	}
 
-	
 
-	
 	@FindBy(xpath = "//span[normalize-space()='Medicine']")
 	private WebElement medicine;
 	

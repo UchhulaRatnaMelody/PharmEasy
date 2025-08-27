@@ -13,9 +13,18 @@ public class UserPage {
 		PageFactory.initElements(driver, this);
 	}
 	
-	@FindBy(xpath = "//span[text()='My Addresses']")
+	@FindBy(xpath = "//a[@aria-label='login']")
+	private WebElement userafterLogin;
+	
+	@FindBy(xpath = "//a[@href='/account/profile/addresses']")
 	private WebElement myAddress;
-	
-	
+
+	public WebElement getUserafterLogin() {
+		return userafterLogin;
+	}
+
+	public WebElement getMyAddress() {
+		return myAddress;
+	}
 
 }

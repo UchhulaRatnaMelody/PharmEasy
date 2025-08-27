@@ -2,6 +2,7 @@ package genericUtility;
 
 import java.time.Duration;
 
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
@@ -42,5 +43,19 @@ public class WebDriverUtility {
 		Actions act = new Actions(driver);
 		act.scrollToElement(ele).perform();
 	}
+	
+
+	public void explicitWait(WebDriver driver, WebElement element, int timeoutInSeconds) {
+	    WebDriverWait wait = new WebDriverWait(driver, java.time.Duration.ofSeconds(timeoutInSeconds));
+	    wait.until(ExpectedConditions.visibilityOf(element));
+	}
+	
+
+	public void scrollIntoView(WebDriver driver, WebElement element) {
+	    JavascriptExecutor js = (JavascriptExecutor) driver;
+	    js.executeScript("arguments[0].scrollIntoView(true);", element);
+	}
+
+
 
 }

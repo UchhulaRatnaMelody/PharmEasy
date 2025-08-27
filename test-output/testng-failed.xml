@@ -10,6 +10,7 @@
           <include name="beforeTest"/>
           <include name="afterClass"/>
           <include name="beforeSuite"/>
+          <include name="beforeMethod"/>
           <include name="afterTest"/>
           <include name="beforeClass"/>
           <include name="setup"/>

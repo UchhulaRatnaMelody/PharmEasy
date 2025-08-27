@@ -1,18 +1,12 @@
 package pharmeasy;
 
-import java.io.IOException;
-
-import javax.xml.xpath.XPath;
-
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
 import org.sikuli.script.FindFailed;
 import org.sikuli.script.Pattern;
 import org.sikuli.script.Screen;
-import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
-import baseClassUtility.BaseClass;
+import baseClassUtility.BaseClassLogin;
 import genericUtility.PropertyFileUtility;
 import genericUtility.WebDriverUtility;
 import objectRepository.AddressPage;
@@ -20,7 +14,7 @@ import objectRepository.HomePage;
 import objectRepository.LoginPage;
 import objectRepository.uploadObjectRepository;
 
-public class Uploading  extends BaseClass{
+public class Uploading  extends BaseClassLogin{
 	
 	HomePage hp ;
 	PropertyFileUtility pfu;
@@ -29,21 +23,6 @@ public class Uploading  extends BaseClass{
 	WebDriverUtility wdu;
 	uploadObjectRepository UOR;
 	
-	//WebDriver driver;
-	@BeforeMethod
-	  public void beforeMethod() throws IOException, InterruptedException {
-		hp = new HomePage(driver);
-		pfu = new PropertyFileUtility();
-		lp = new LoginPage(driver);
-	
-//		String phoneNo = pfu.readDataFromProperty("phone");
-		hp.getLogin().click();
-		lp.getMobile().sendKeys("9390899287");
-		lp.getSendOPTBtn().click();
-		Thread.sleep(40000);
-		lp.getSendOPTBtn().click();
-		
-	  }
 	@Test
 	public void upload() throws InterruptedException, FindFailed {
 		UOR = new uploadObjectRepository(driver);

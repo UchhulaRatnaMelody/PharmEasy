@@ -2,10 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
     <line>
+      <![CDATA[Report configuration started]]>
+    </line>
+    <line>
       <![CDATA[---------DataBase Connectivity is established---------]]>
     </line>
     <line>
       <![CDATA[------------Pre Condition----------]]>
+    </line>
+    <line>
+      <![CDATA[=======STARTED====== setup]]>
     </line>
     <line>
       <![CDATA[Dolo 650mg Strip Of 15 Tablets]]>
@@ -20,6 +26,9 @@
       <![CDATA[Qty 2]]>
     </line>
     <line>
+      <![CDATA[=======SUCCESS====== setup]]>
+    </line>
+    <line>
       <![CDATA[------------Closing the WebBrowser----------]]>
     </line>
     <line>
@@ -29,31 +38,38 @@
       <![CDATA[---------DataBase disconnected--------]]>
     </line>
   </reporter-output>
-  <suite started-at="2025-08-27T20:09:32 IST" name="Default suite" finished-at="2025-08-27T20:10:07 IST" duration-ms="35927">
+  <suite started-at="2025-08-27T22:32:59 IST" name="AddToCartSuite" finished-at="2025-08-27T22:34:43 IST" duration-ms="103457">
     <groups>
     </groups>
-    <test started-at="2025-08-27T20:09:32 IST" name="Default test" finished-at="2025-08-27T20:10:07 IST" duration-ms="35927">
+    <test started-at="2025-08-27T22:32:59 IST" name="Test" finished-at="2025-08-27T22:34:43 IST" duration-ms="103457">
       <class name="pharmeasy.AddToCart">
-        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:09:31 IST" name="beforeSuite" finished-at="2025-08-27T20:09:32 IST" duration-ms="12" status="PASS">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:32:59 IST" name="beforeSuite" finished-at="2025-08-27T22:32:59 IST" duration-ms="16" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[---------DataBase Connectivity is established---------]]>
             </line>
           </reporter-output>
         </test-method> <!-- beforeSuite -->
-        <test-method is-config="true" signature="beforeTest()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:09:32 IST" name="beforeTest" finished-at="2025-08-27T20:09:32 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:32:59 IST" name="beforeTest" finished-at="2025-08-27T22:32:59 IST" duration-ms="1" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[------------Pre Condition----------]]>
             </line>
           </reporter-output>
         </test-method> <!-- beforeTest -->
-        <test-method is-config="true" signature="beforeClass()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:09:32 IST" name="beforeClass" finished-at="2025-08-27T20:09:36 IST" duration-ms="4491" status="PASS">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:32:59 IST" name="beforeClass" finished-at="2025-08-27T22:33:05 IST" duration-ms="5818" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClass -->
-        <test-method signature="setup()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:09:36 IST" name="setup" finished-at="2025-08-27T20:10:07 IST" duration-ms="31391" status="PASS">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:33:05 IST" name="beforeMethod" finished-at="2025-08-27T22:33:05 IST" duration-ms="2" status="PASS">
           <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="setup()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:33:05 IST" name="setup" finished-at="2025-08-27T22:34:43 IST" duration-ms="97509" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[=======STARTED====== setup]]>
+            </line>
             <line>
               <![CDATA[Dolo 650mg Strip Of 15 Tablets]]>
             </line>
@@ -66,27 +82,30 @@
             <line>
               <![CDATA[Qty 2]]>
             </line>
+            <line>
+              <![CDATA[=======SUCCESS====== setup]]>
+            </line>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="afterMethod()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:10:07 IST" name="afterMethod" finished-at="2025-08-27T20:10:07 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:34:43 IST" name="afterMethod" finished-at="2025-08-27T22:34:43 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterMethod -->
-        <test-method is-config="true" signature="afterClass()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:10:07 IST" name="afterClass" finished-at="2025-08-27T20:10:07 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:34:43 IST" name="afterClass" finished-at="2025-08-27T22:34:43 IST" duration-ms="5" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[------------Closing the WebBrowser----------]]>
             </line>
           </reporter-output>
         </test-method> <!-- afterClass -->
-        <test-method is-config="true" signature="afterTest()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:10:07 IST" name="afterTest" finished-at="2025-08-27T20:10:07 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:34:43 IST" name="afterTest" finished-at="2025-08-27T22:34:43 IST" duration-ms="0" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[----------Post Condition-----------]]>
             </line>
           </reporter-output>
         </test-method> <!-- afterTest -->
-        <test-method is-config="true" signature="afterSuite()[pri:0, instance:pharmeasy.AddToCart@5c671d7f]" started-at="2025-08-27T20:10:07 IST" name="afterSuite" finished-at="2025-08-27T20:10:07 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:pharmeasy.AddToCart@c86b9e3]" started-at="2025-08-27T22:34:43 IST" name="afterSuite" finished-at="2025-08-27T22:34:43 IST" duration-ms="3" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[---------DataBase disconnected--------]]>
@@ -94,6 +113,6 @@
           </reporter-output>
         </test-method> <!-- afterSuite -->
       </class> <!-- pharmeasy.AddToCart -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- Test -->
+  </suite> <!-- AddToCartSuite -->
 </testng-results>

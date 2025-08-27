@@ -1,66 +1,113 @@
 package pharmeasy;
 
 import java.io.IOException;
+import java.time.Duration;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
-import org.testng.annotations.BeforeMethod;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.Test;
 
-import baseClassUtility.BaseClass;
+import baseClassUtility.BaseClassLogin;
 import genericUtility.PropertyFileUtility;
 import genericUtility.WebDriverUtility;
 import objectRepository.AddressPage;
+import objectRepository.EditPage;
 import objectRepository.HomePage;
 import objectRepository.LoginPage;
+import objectRepository.UserPage;
 
-public class Address extends BaseClass {
+public class Address extends BaseClassLogin {
 	
 	HomePage hp ;
 	PropertyFileUtility pfu;
 	LoginPage lp;
 	AddressPage Ap;
 	WebDriverUtility wdu;
+	UserPage up;
+	EditPage ep;
 	
-	@BeforeMethod
-	  public void beforeMethod() throws IOException, InterruptedException {
-		hp = new HomePage(driver);
-		pfu = new PropertyFileUtility();
-		lp = new LoginPage(driver);
-		
-		
-		
-		String phoneNo = pfu.readDataFromProperty("phone");
-		hp.getLogin().click();
-		lp.getMobile().sendKeys("9390899287");
-		lp.getSendOPTBtn().click();
-		Thread.sleep(30000);
-		lp.getSendOPTBtn().click();
-		
-	  }
+	
 	
   @Test
-  public void newAddress() throws InterruptedException {
+  public void newAddress() throws InterruptedException, IOException {
 	  hp = new HomePage(driver);
 	  Ap = new AddressPage(driver);
 	  wdu = new WebDriverUtility();
+	  pfu = new PropertyFileUtility();
+	  
+	  String Name = pfu.readDataFromProperty("Name");
+	  String pincode = pfu.readDataFromProperty("pincode");
+	  String No = pfu.readDataFromProperty("No");
+	  String phoneNo = pfu.readDataFromProperty("phone");
+	  String Street = pfu.readDataFromProperty("Street");
+	  String editAddress = pfu.readDataFromProperty("editAddress");
+	  
+	  WebElement pin;
 	  try {
-	  WebElement pin = hp.getPincode();
+	   pin = hp.getPincode();
 	  }catch(Exception e){
-		  WebElement pin = hp.getPincode();
+		  pin = hp.getPincode();
 	  }
-	  WebElement pin = hp.getPincode();
+	  pin = hp.getPincode();
 	  Thread.sleep(5000);
 	  wdu.EleToDisplay(pin, driver);
 	  pin.click();
+	  
 	  wdu.EleToDisplay(pin, driver);
 	  Ap.getAddressBtn().click();
-	  Ap.getDeliverTo().sendKeys("Melody");
-	  Ap.getMobilenumber().sendKeys("9019748968");
-	  Ap.getPincode().sendKeys("560077");
-	  Ap.getHouseNum().sendKeys("39 anugraha fram");
-	  Ap.getStreetName().sendKeys("anagalapura");
+	  
+	  Ap.getDeliverTo().sendKeys(Name);
+	  Ap.getMobilenumber().sendKeys(phoneNo);
+	  Ap.getPincode().sendKeys(pincode);
+	  Ap.getHouseNum().sendKeys(No);
+	  Ap.getStreetName().sendKeys(Street);
 	  Ap.getHomeAddress().click();
+	  
 	  Ap.getSaveAndContinue().click();
+	  
+	  //nav to address
+	  up = new UserPage(driver);
+	  WebElement User = up.getUserafterLogin();
+	  try {
+		    wdu.moveToEle(User, driver);
+		    User.click();
+		    Thread.sleep(2000);
+		    wdu.explicitWait(driver, up.getMyAddress(), 10);
+		    wdu.scrollIntoView(driver, up.getMyAddress());
+		    up.getMyAddress().click();
+		} catch (Exception e) {
+		    wdu.moveToEle(User, driver);
+		    User.click();
+		    Thread.sleep(2000);
+		    wdu.explicitWait(driver, up.getMyAddress(), 10);
+		    wdu.scrollIntoView(driver, up.getMyAddress());
+		    up.getMyAddress().click();
+		}
+
+	  up.getMyAddress().click();
+	  
+	  //edit page operations
+	  ep = new EditPage(driver);
+	  ep.getEditBtn().click();
+	  WebElement editAdd = ep.getEditAddress();
+	  editAdd.clear();
+	  editAdd.sendKeys(editAddress);
+	  ep.getUpdate().click();
+	  
+	  WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+	  wait.until(ExpectedConditions.invisibilityOfElementLocated(By.cssSelector("div.jss48")));
+
+	  
+	  //deleting
+	  ep.getRemoveAddress().click();
+	  ep.getCancelAddress().click();
+//	  ep.getDeleteAddress().click();
+	  WebDriverWait wait1 = new WebDriverWait(driver, Duration.ofSeconds(10));
+	  WebElement deleteBtn = wait1.until(ExpectedConditions.elementToBeClickable(By.xpath("//button[text()='Delete']")));
+	  deleteBtn.click();
+
 	  
 	  
   }
