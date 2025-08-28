@@ -6,7 +6,8 @@
 	</listeners>
 	<test thread-count="5" name="Test">
 		<classes>
-			<class name="pharmeasy.AddToCart" />
+			<!--<class name="pharmeasy.AddToCart" />-->
+			<class name="pharmeasy.ApplyOfferTest"/>
 		</classes>
 	</test> <!--
 	Test -->

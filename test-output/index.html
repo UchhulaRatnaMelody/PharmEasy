@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-AddToCartSuite" class="navigator-link">
-              <span class="suite-name border-passed">AddToCartSuite</span>
+              <span class="suite-name border-failed">AddToCartSuite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,21 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">1 method, 1 failed,   </span>
                   </li>
                   <li>
-                    <span class="method-list-title passed">Passed methods</span>
-                    <span class="show-or-hide-methods passed">
-                      <a href="#" panel-name="suite-AddToCartSuite" class="hide-methods passed suite-AddToCartSuite"> (hide)</a> <!-- hide-methods passed suite-AddToCartSuite -->
-                      <a href="#" panel-name="suite-AddToCartSuite" class="show-methods passed suite-AddToCartSuite"> (show)</a> <!-- show-methods passed suite-AddToCartSuite -->
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-AddToCartSuite" class="hide-methods failed suite-AddToCartSuite"> (hide)</a> <!-- hide-methods failed suite-AddToCartSuite -->
+                      <a href="#" panel-name="suite-AddToCartSuite" class="show-methods failed suite-AddToCartSuite"> (show)</a> <!-- show-methods failed suite-AddToCartSuite -->
                     </span>
-                    <div class="method-list-content passed suite-AddToCartSuite">
+                    <div class="method-list-content failed suite-AddToCartSuite">
                       <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-AddToCartSuite" title="pharmeasy.AddToCart" class="method navigator-link" hash-for-method="setup">setup</a> <!-- method navigator-link -->
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-AddToCartSuite" title="pharmeasy.ApplyOfferTest" class="method navigator-link" hash-for-method="ApplyFil">ApplyFil</a> <!-- method navigator-link -->
                       </span>
                       <br/>
-                    </div> <!-- method-list-content passed suite-AddToCartSuite -->
+                    </div> <!-- method-list-content failed suite-AddToCartSuite -->
                   </li>
                 </ul>
               </div> <!-- suite-section-content -->
@@ -118,21 +118,48 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-AddToCartSuite" class="panel AddToCartSuite">
-          <div class="suite-AddToCartSuite-class-passed">
+          <div class="suite-AddToCartSuite-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">pharmeasy.AddToCart</span>
+              <img src="failed.png"/>
+              <span class="class-name">pharmeasy.ApplyOfferTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="setup">
-                  </a> <!-- setup -->
-                  <span class="method-name">setup</span>
+                  <a name="ApplyFil">
+                  </a> <!-- ApplyFil -->
+                  <span class="method-name">ApplyFil</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//button[text()=&apos;Continue&apos;])&quot;}
+  (Session info: chrome=139.0.7258.139)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21c230bba15f1340e4a2aa2fca5dae9f, findElement {using=xpath, value=(//button[text()=&apos;Continue&apos;])}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\ratna\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56849}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56849/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21c230bba15f1340e4a2aa2fca5dae9f
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at pharmeasy.ApplyOfferTest.ApplyFil(ApplyOfferTest.java:75)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-AddToCartSuite-class-passed -->
+          </div> <!-- suite-AddToCartSuite-class-failed -->
         </div> <!-- panel AddToCartSuite -->
         <div panel-name="test-xml-AddToCartSuite" class="panel">
           <div class="main-panel-header rounded-window-top">
@@ -148,7 +175,7 @@
   &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Test&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;pharmeasy.AddToCart&quot;/&gt;
+      &lt;class name=&quot;pharmeasy.ApplyOfferTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Test --&gt;
 &lt;/suite&gt; &lt;!-- AddToCartSuite --&gt;
@@ -190,9 +217,9 @@ data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'setup')
-data.setCell(0, 2, 'pharmeasy.AddToCart')
-data.setCell(0, 3, 97509);
+data.setCell(0, 1, 'ApplyFil')
+data.setCell(0, 2, 'pharmeasy.ApplyOfferTest')
+data.setCell(0, 3, 85134);
 window.suiteTableData['AddToCartSuite']= { tableData: data, tableDiv: 'times-div-AddToCartSuite'}
 return data;
 }
@@ -209,14 +236,10 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="reporter-method-div">
-              <span class="reporter-method-name">setup</span>
+              <span class="reporter-method-name">ApplyFil</span>
               <div class="reporter-method-output-div">
-                <span class="reporter-method-output">=======STARTED====== setup</span>
-                <span class="reporter-method-output">Dolo 650mg Strip Of 15 Tablets</span>
-                <span class="reporter-method-output">Dolopar 650mg Strip Of 15 Tablets</span>
-                <span class="reporter-method-output">Qty 4</span>
-                <span class="reporter-method-output">Qty 2</span>
-                <span class="reporter-method-output">=======SUCCESS====== setup</span>
+                <span class="reporter-method-output">=======STARTED======ApplyFil</span>
+                <span class="reporter-method-output">=======FAILED======ApplyFil</span>
               </div> <!-- reporter-method-output-div -->
             </div> <!-- reporter-method-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -234,42 +257,44 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">pharmeasy.AddToCart</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">pharmeasy.ApplyOfferTest</div> <!-- chronological-class-name -->
               <div class="configuration-suite before">
                 <span class="method-name">beforeSuite</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-suite before -->
               <div class="configuration-test before">
                 <span class="method-name">beforeTest</span>
-                <span class="method-start">23 ms</span>
+                <span class="method-start">40 ms</span>
               </div> <!-- configuration-test before -->
               <div class="configuration-class before">
                 <span class="method-name">beforeClass</span>
-                <span class="method-start">40 ms</span>
+                <span class="method-start">76 ms</span>
               </div> <!-- configuration-class before -->
               <div class="configuration-method before">
                 <span class="method-name">beforeMethod</span>
-                <span class="method-start">5903 ms</span>
+                <span class="method-start">11210 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">setup</span>
-                <span class="method-start">5907 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">ApplyFil</span>
+                <span class="method-start">11221 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">afterMethod</span>
-                <span class="method-start">103450 ms</span>
+                <span class="method-start">96692 ms</span>
               </div> <!-- configuration-method after -->
               <div class="configuration-class after">
                 <span class="method-name">afterClass</span>
-                <span class="method-start">103460 ms</span>
+                <span class="method-start">96694 ms</span>
               </div> <!-- configuration-class after -->
               <div class="configuration-test after">
                 <span class="method-name">afterTest</span>
-                <span class="method-start">103474 ms</span>
+                <span class="method-start">96701 ms</span>
               </div> <!-- configuration-test after -->
               <div class="configuration-suite after">
                 <span class="method-name">afterSuite</span>
-                <span class="method-start">103525 ms</span>
+                <span class="method-start">96771 ms</span>
               </div> <!-- configuration-suite after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

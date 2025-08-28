@@ -1,12 +1,12 @@
 package pharmeasy;
 
 import java.io.IOException;
-import java.util.List;
 
 import org.apache.poi.EncryptedDocumentException;
-import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebElement;
+import org.testng.Assert;
+import org.testng.Reporter;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
@@ -73,17 +73,25 @@ public class RemoveFromCart extends BaseClass {
 		ppd.getViewcart().click();
 		Thread.sleep(2000);
 		
-		
-		
-		ppd.getRemoveIcon().click();
+		ppd.getRemQty().click();
+	 	WebElement getRemoveQntyNum = ppd.getRemoveQntyNum();
+	 	wdu.explicitWait(driver, getRemoveQntyNum, 20);
+	 	wdu.moveToEle(getRemoveQntyNum, driver);
+	 	getRemoveQntyNum.click();
+	 	
+	 	WebElement getRemoveIcon = ppd.getRemoveIcon();
+	 	Thread.sleep(5000);
+	 	getRemoveIcon.click();
 		WebElement rem = ppd.getRemove();
-		jse.executeScript("arguments[0].scrollIntoView(false)",rem);
-	 	Thread.sleep(2000);
+		jse.executeScript("arguments[0].scrollIntoView(true)",rem);
+		Thread.sleep(5000);
 		jse.executeScript("arguments[0].click();", rem);
 		
-
-		
-		
+		//verification
+		String expected ="0 Items in your Cart";
+		String actual = ppd.getMessage().getText();
+		Assert.assertEquals(actual, expected,"not removed");
+		Reporter.log("Removed successfully " +actual,true);
 	}
 	
 //data provider

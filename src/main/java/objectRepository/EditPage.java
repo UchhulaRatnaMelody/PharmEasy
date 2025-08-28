@@ -61,5 +61,6 @@ public class EditPage {
 	public WebElement getDeleteAddress() {
 		return DeleteAddress;
 	}
-
+	
+	
 }

@@ -3,6 +3,7 @@ package baseClassUtility;
 import java.io.IOException;
 
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
@@ -47,7 +48,7 @@ public class BaseClassLogin {
 
 		String phoneNo = pfu.readDataFromProperty("phone");
 		hp.getLogin().click();
-		lp.getMobile().sendKeys("6303148667");
+		lp.getMobile().sendKeys("7676785423");
 		lp.getSendOPTBtn().click();
 		Thread.sleep(20000);
 		lp.getSendOPTBtn().click();
@@ -56,6 +57,11 @@ public class BaseClassLogin {
 
 	  @AfterMethod
 	  public void afterMethod() {
+		 up = new UserPage(driver);
+		 wdu = new WebDriverUtility();
+		 WebElement LogOut = up.getUserLogOut();
+		 wdu.moveToEle(LogOut, driver);
+		 up.getLogOut().click();
 	  }
 
 	  @BeforeClass

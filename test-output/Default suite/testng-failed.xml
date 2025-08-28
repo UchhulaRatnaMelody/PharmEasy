@@ -3,19 +3,19 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="pharmeasy.AddToCart">
+      <class name="pharmeasy.ApplyOfferTest">
         <methods>
           <include name="afterSuite"/>
           <include name="afterMethod"/>
           <include name="beforeTest"/>
           <include name="afterClass"/>
+          <include name="ApplyFil"/>
           <include name="beforeSuite"/>
           <include name="beforeMethod"/>
           <include name="afterTest"/>
           <include name="beforeClass"/>
-          <include name="setup"/>
         </methods>
-      </class> <!-- pharmeasy.AddToCart -->
+      </class> <!-- pharmeasy.ApplyOfferTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

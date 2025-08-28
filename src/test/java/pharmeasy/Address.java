@@ -73,14 +73,12 @@ public class Address extends BaseClassLogin {
 	  try {
 		    wdu.moveToEle(User, driver);
 		    User.click();
-		    Thread.sleep(2000);
 		    wdu.explicitWait(driver, up.getMyAddress(), 10);
 		    wdu.scrollIntoView(driver, up.getMyAddress());
 		    up.getMyAddress().click();
 		} catch (Exception e) {
 		    wdu.moveToEle(User, driver);
 		    User.click();
-		    Thread.sleep(2000);
 		    wdu.explicitWait(driver, up.getMyAddress(), 10);
 		    wdu.scrollIntoView(driver, up.getMyAddress());
 		    up.getMyAddress().click();
@@ -101,14 +99,14 @@ public class Address extends BaseClassLogin {
 
 	  
 	  //deleting
-	  ep.getRemoveAddress().click();
-	  ep.getCancelAddress().click();
-//	  ep.getDeleteAddress().click();
-	  WebDriverWait wait1 = new WebDriverWait(driver, Duration.ofSeconds(10));
-	  WebElement deleteBtn = wait1.until(ExpectedConditions.elementToBeClickable(By.xpath("//button[text()='Delete']")));
-	  deleteBtn.click();
 
-	  
+  
+	  wait.until(ExpectedConditions.elementToBeClickable(ep.getRemoveAddress())).click();
+      wait.until(ExpectedConditions.elementToBeClickable(ep.getCancelAddress())).click();
+      wait.until(ExpectedConditions.elementToBeClickable(ep.getRemoveAddress())).click();
+      wait.until(ExpectedConditions.elementToBeClickable(ep.getDeleteAddress())).click();
+      driver.navigate().refresh();
+ 
 	  
   }
   

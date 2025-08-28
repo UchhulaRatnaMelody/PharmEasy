@@ -29,4 +29,24 @@ public class LoginPage {
 		return sendOPTBtn;
 	}
 	
+	@FindBy(xpath = "//input[@id='mobile']")
+	private WebElement mobileToApplyCoupon;
+	
+	@FindBy(xpath = "(//button[@type='submit'])[2]")
+	private WebElement submitApply;
+	
+	@FindBy(xpath = "(//button[text()='Continue'])")
+	private WebElement contine;
+
+	public WebElement getMobileToApplyCoupon() {
+		return mobileToApplyCoupon;
+	}
+
+	public WebElement getSubmitApply() {
+		return submitApply;
+	}
+
+	public WebElement getContine() {
+		return contine;
+	}
 }

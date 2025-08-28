@@ -26,5 +26,19 @@ public class UserPage {
 	public WebElement getMyAddress() {
 		return myAddress;
 	}
+	
+	@FindBy(xpath = "//span[text()='User']")
+	private WebElement UserLogOut;
+	
+	@FindBy(xpath = "//a[text()='Log Out']")
+	private WebElement logOut;
+
+	public WebElement getLogOut() {
+		return logOut;
+	}
+
+	public WebElement getUserLogOut() {
+		return UserLogOut;
+	}
 
 }

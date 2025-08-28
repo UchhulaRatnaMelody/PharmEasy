@@ -86,6 +86,12 @@ public class HomePage {
 		return cart;
 	}
 	
+	@FindBy(xpath = "(//a[text()='Healthcare'])[2]")
+	private WebElement HealthCare2;
+
+	public WebElement getHealthCare2() {
+		return HealthCare2;
+	}
 
 
 }

@@ -54,5 +54,5 @@ public class Uploading  extends BaseClassLogin{
 		sc.wait(open2,5);
 		sc.click(open2);
 	}
-
+	
 }

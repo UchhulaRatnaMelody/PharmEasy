@@ -47,7 +47,7 @@ public class ProductPageDetails {
 	private WebElement addToCart;
 	
 	//select quantity
-	@FindBy(xpath = "//li[@data-value='1']")
+	@FindBy(xpath = "//li[@data-value='3']")
 	private WebElement quantity;
 	
 	public WebElement getAddToCart() {
@@ -96,6 +96,40 @@ public class ProductPageDetails {
 	
 	public String getTilte() {
 		return Title.getText();
+	}
+	
+	@FindBy(xpath = "//div[@aria-haspopup='listbox']")
+	private WebElement remQty;
+	
+	public WebElement getRemQty() {
+		return remQty;
+	}
+	
+    @FindBy(xpath = "//li[@data-value='1']")
+    private WebElement removeQntyNum;
+    
+	public WebElement getRemoveQntyNum() {
+		return removeQntyNum;
+	}
+	
+	@FindBy(xpath = "(//div[@class='ProductCard_productName__nWQ3x'])[1]")
+	private WebElement productName;
+	
+	public WebElement getProductName() {
+		return productName;
+	}
+	
+	@FindBy(xpath = "(//div[@class='QuantitySelector_quantitySelectorContainer___kAMV'])[1]")
+	private WebElement cartButton;
+	
+	public WebElement getCartButton() {
+		return cartButton;
+	}
+	
+	@FindBy(xpath = "//span[contains(text(),'Items in your Cart')]")
+	private WebElement message;
+	public WebElement getMessage() {
+		return message;
 	}
 
 }
